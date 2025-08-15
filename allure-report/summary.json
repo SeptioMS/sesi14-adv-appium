@@ -1,0 +1,1 @@
+{"name":"Allure Report","stats":{"total":1,"new":1,"passed":1},"status":"passed","duration":6471,"createdAt":1755231766144,"plugin":"Awesome","newTests":[{"id":"33ffe8bc45b8d4410ed6e3d6feeffd01","name":"should open alert dialog then text entry dialog","status":"passed","duration":6471}],"flakyTests":[],"retryTests":[]}
