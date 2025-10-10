@@ -1,6 +1,6 @@
 
 
-# 📱 sesi14-adv-appium
+# 📱 Appium Mobile Test Project II — sesi14-adv-appium
 
 Advanced mobile test automation project using **WebdriverIO** and **Appium** for Android applications.
 
